@@ -12,11 +12,9 @@
   - 图文纵排
   - 信息卡列表
 
-![](https://img.alicdn.com/tps/TB1ONfTKpXXXXb3XXXXXXXXXXXX-346-621.png)
+![](https://img.alicdn.com/tps/TB1nYvqJFXXXXasXFXXXXXXXXXX-292-743.png)
 
-![](https://img.alicdn.com/tps/TB1Cw2ZKpXXXXXPXXXXXXXXXXXX-344-326.png)
-
-![](https://img.alicdn.com/tps/TB1X7LSKpXXXXcYXXXXXXXXXXXX-351-469.png)
+![](https://img.alicdn.com/tps/TB16LjXJFXXXXXfaXXXXXXXXXXX-291-603.png)
 
 - 以下是组件使用方式介绍
 
@@ -30,9 +28,16 @@
     iconName='angle-right'
     iconWidth={20}
     isDelete={false}
+    onClick={this.handleClick.bind(this)}
+    clickPhoto={this.handleClickImg.bind(this)}
     data={[
     {
         imgUrl : "https://img.alicdn.com/tps/TB1P1vaLpXXXXXxaXXXXXXXXXXX-50-50.jpg",
+        title : "列表标题",
+        text : "列表内容测试测试测试测试测试测试测试测试测试测试测试测试",
+        date  : "2016-7-18"
+    },
+    {
         title : "列表标题",
         text : "列表内容测试测试测试测试测试测试测试测试测试测试测试测试"
     }]}/>
@@ -138,11 +143,11 @@
 ```
 ### data
 
-描述：列表数据
+描述：列表数据，data中某一项不传即为空
 
 类型：`Array`
 
-默认：`[{imgUrl:'',title:'',text:''}]`
+默认：`[{imgUrl:'',title:'',text:'',date:''}]`
 
 必选：是
 
@@ -153,11 +158,75 @@
     {
         imgUrl : "https://img.alicdn.com/tps/TB1P1vaLpXXXXXxaXXXXXXXXXXX-50-50.jpg",
         title : "列表标题",
-        text : "列表内容测试测试测试测试测试测试测试测试测试测试测试测试"
+        text : "列表内容测试测试测试测试测试测试测试测试测试测试测试测试",
+        date : "2016-7-18"
     }]}/>
 ```
 
 ## APIs
-无
 
+### onClick
 
+描述：列表的 onClick 回调，参数 dataItem 为当前点击的这一 list 的 data 对象
+
+类型：`Function`
+
+默认：``
+
+必选：否
+
+示例：
+
+```
+handleClick(e,dataItem){
+  do something...
+}
+
+<List
+  onClick={this.handleClick.bind(this)}
+/>
+```
+
+### clickPhoto
+
+描述：列表头像的 onClick 回调,参数 imgUrl 为当前点击的这一头像的 url
+
+类型：`Function`
+
+默认：``
+
+必选：否
+
+示例：
+
+```
+handleClickImg(e,imgUrl){
+  do something...
+}
+
+<List
+  clickPhoto={this.handleClickImg.bind(this)}
+/>
+```
+
+### onDelete
+
+描述：列表滑动删除的回调函数，参数 dataItem 为当前删除的这一 list 的 data 对象
+
+类型：`Function`
+
+默认：``
+
+必选：否
+
+示例：
+
+```
+handleDelete(e,dataItem){
+  do something...
+}
+
+<List
+  onDelete={this.handleDelete.bind(this)}
+/>
+```
