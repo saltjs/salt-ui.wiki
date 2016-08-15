@@ -18,7 +18,7 @@
 ####表单控件
 * [field](https://github.com/saltjs/salt-ui/wiki/field)
 * [text-field](https://github.com/saltjs/salt-ui/wiki/text-field)
-* [textarea-field](https://github.com/saltjs/salt-ui/wiki/textarea/field)
+* [textarea-field](https://github.com/saltjs/salt-ui/wiki/textarea-field)
 * [checkbox-field](https://github.com/saltjs/salt-ui/wiki/checkbox-field)
 * [radio-field](https://github.com/saltjs/salt-ui/wiki/radio-field)
 * [select-field](https://github.com/saltjs/salt-ui/wiki/select-field)
