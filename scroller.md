@@ -51,7 +51,8 @@ t.refs.sc.scroller.scrollTo(0, 100);
 render() {
     return (
         <Scroller>
-            <GroupList title={"列表标题1"}>
+            <Group.Head>{"列表标题1"}</Group.Head>
+            <Group.List>
                 <div className="tLH44 tPL10">aa</div>
                 <div className="tLH44 tPL10">aa</div>
                 <div className="tLH44 tPL10">aa</div>
@@ -60,7 +61,7 @@ render() {
                 <div className="tLH44 tPL10">aa</div>
                 <div className="tLH44 tPL10">aa</div>
                 <div className="tLH44 tPL10">aa</div>
-            </GroupList>
+            </Group.List>
         </Scroller>
     );
 }
