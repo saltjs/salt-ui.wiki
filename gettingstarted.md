@@ -10,10 +10,10 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 
 |来源|地址|
 |---|----|
-| css| [//g.alicdn.com/platform/tingle-ui/1.1.9/salt-ui.min.css](//g.alicdn.com/platform/tingle-ui/1.1.9/salt-ui.min.css) |
-|js| [//g.alicdn.com/platform/tingle-ui/1.1.9/salt-ui.min.js](//g.alicdn.com/platform/tingle-ui/1.1.9/salt-ui.min.js)|
+| css| [//g.alicdn.com/platform/tingle-ui/1.1.10/salt-ui.min.css](//g.alicdn.com/platform/tingle-ui/1.1.10/salt-ui.min.css) |
+|js| [//g.alicdn.com/platform/tingle-ui/1.1.10/salt-ui.min.js](//g.alicdn.com/platform/tingle-ui/1.1.10/salt-ui.min.js)|
 
-目前 salt-ui 最新的版本是 **1.1.9**
+目前 salt-ui 最新的版本是 **1.1.10**
 
 #### 方式二（npm）
 
@@ -33,7 +33,7 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 		<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
 		<meta http-equiv="cleartype" content="on">
 		<!-- 外部样式资源加载 -->
-		<link rel="stylesheet" href="//g.alicdn.com/platform/tingle-ui/1.1.9/salt-ui.min.css">
+		<link rel="stylesheet" href="//g.alicdn.com/platform/tingle-ui/1.1.10/salt-ui.min.css">
 		<!-- 项目样式资源加载 -->
 		<link rel="stylesheet" href="./app.css">
 		<!-- 外部脚本资源加载 -->
@@ -42,7 +42,7 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 	<body class="zh-cn">
 		<div id="App"></div>
 		<script src="https://g.alicdn.com/ilw/ding/0.9.2/scripts/dingtalk.js"></script>
-		<script src="//g.alicdn.com/platform/tingle-ui/1.1.9/salt-ui.min.js"></script>
+		<script src="//g.alicdn.com/platform/tingle-ui/1.1.10/salt-ui.min.js"></script>
 		<!-- 项目脚本资源加载 -->
 		<script src="./app-zh-cn.js"></script>
 	</body>
