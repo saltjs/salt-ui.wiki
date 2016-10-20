@@ -49,5 +49,7 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 </html>
 ```
 
-更多的上手示例，请参考 https://github.com/saltjs/salt-ui/blob/master/demo/html/index.html
+- 更多的上手示例，请参考 https://github.com/saltjs/salt-ui/blob/master/demo/html/index.html
+
+- 全部组件的文档请访问这里 http://g.alicdn.com/platform/tingle-ui/1.1.10/docs/docs.html
 
