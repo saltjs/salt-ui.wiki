@@ -47,7 +47,7 @@ var images = [{
     href: 'http://domain.html'
 }];
 
-<Gallery images={this.state.images}
+<Gallery images={images}
     lazyLoad={false}
     showNav={true}/>
 ```
