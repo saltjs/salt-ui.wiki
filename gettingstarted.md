@@ -1,55 +1,30 @@
-# 快速上手
+# salt-ui
 
-### salt-ui
+## 快速上手
+salt-ui 是一套基于 react 的 ui 组件库，遵循钉钉微应用设计规范。salt-ui 组件库包括一个 css 文件以及一个 js 文件，钉钉提供了 CDN 链接：
 
-salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。salt-ui组件库包括一个css文件以及一个js文件，有以下几种获取salt-ui的方式：
+[salt-ui.min.js][js]
 
-#### 方式一（推荐）
+[salt-ui.min.css][css]
 
-钉钉提供了 CDN 链接，推荐使用，链接如下：
+## 快速上手
+1. 下载安装开发环境（推荐使用 [Nowa]）
 
-|来源|地址|
-|---|----|
-| css| [//g.alicdn.com/platform/tingle-ui/1.2.0/salt-ui.min.css](//g.alicdn.com/platform/tingle-ui/1.2.0/salt-ui.min.css) |
-|js| [//g.alicdn.com/platform/tingle-ui/1.2.0/salt-ui.min.js](//g.alicdn.com/platform/tingle-ui/1.2.0/salt-ui.min.js)|
+    [Windows 版下载地址]
 
-目前 salt-ui 最新的版本是 **1.2.0**
+    [Mac 版下载地址]
 
-#### 方式二（npm）
+2. 选择 nowa-template-salt 项目模板 Create
 
--- 即将提供 --
+3. 点击 Start 启动项目，在浏览器中打开
 
-### 使用
+## 组件列表
+请参考[官方文档]
 
-* 通过以上方式获取到 salt-ui 后，在页面中引入salt-ui的css文件与js文件。
-* 另外，还需要引入0.14.3版本的react-with-addons.min.js以及0.14.3版本的react-dom.min.js
-
-```html
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="utf-8">
-		<title>salt-demo</title>
-		<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
-		<meta http-equiv="cleartype" content="on">
-		<!-- 外部样式资源加载 -->
-		<link rel="stylesheet" href="//g.alicdn.com/platform/tingle-ui/1.2.0/salt-ui.min.css">
-		<!-- 项目样式资源加载 -->
-		<link rel="stylesheet" href="./app.css">
-		<!-- 外部脚本资源加载 -->
-		<script src="//g.alicdn.com/platform/c/??zepto/1.1.6/zepto.min.js,react/0.14.3/react-with-addons.min.js,react/0.14.3/react-dom.min.js,react-router/2.0.0/umd/ReactRouter.min.js,fastclick/1.0.6/lib/fastclick.min.js,lie/3.0.2/dist/lie.polyfill.min.js,natty-db/1.0.2/dist/natty-db.min.js,reflux/0.3.0/dist/reflux.min.js"></script>
-	</head>
-	<body class="zh-cn">
-		<div id="App"></div>
-		<script src="https://g.alicdn.com/ilw/ding/0.9.2/scripts/dingtalk.js"></script>
-		<script src="//g.alicdn.com/platform/tingle-ui/1.2.0/salt-ui.min.js"></script>
-		<!-- 项目脚本资源加载 -->
-		<script src="./app-zh-cn.js"></script>
-	</body>
-</html>
-```
-
-- 更多的上手示例，请参考 https://github.com/saltjs/salt-ui/blob/master/demo/html/index.html
-
-- 全部组件的文档请访问这里 http://g.alicdn.com/platform/tingle-ui/1.2.0/docs/docs.html
-
+[js]: //g.alicdn.com/platform/tingle-ui/2.1.1/salt-ui.min.js
+[css]: //g.alicdn.com/platform/tingle-ui/2.1.1/salt-ui.min.css
+[官方文档]: https://salt-ui.github.io/
+[示例项目]: https://github.com/saltjs/salt-ui
+[Nowa]: https://nowa-webpack.github.io
+[Windows 版下载地址]: https://alixux.org/downloads/nowa-gui.exe
+[Mac 版下载地址]: https://alixux.org/downloads/nowa-gui.dmg
