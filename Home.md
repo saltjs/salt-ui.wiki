@@ -1,42 +1,30 @@
 # salt-ui
 
-###快速上手
-[Getting started](https://github.com/saltjs/salt-ui/wiki/gettingstarted)
+## 快速上手
+salt-ui 是一套基于 react 的 ui 组件库，遵循钉钉微应用设计规范。salt-ui 组件库包括一个 css 文件以及一个 js 文件，钉钉提供了 CDN 链接：
 
-###组件列表
+[salt-ui.min.js][js]
 
-####基础控件
-* [avatar](https://github.com/saltjs/salt-ui/wiki/avatar)
-* [button](https://github.com/saltjs/salt-ui/wiki/button)
-* [switch](https://github.com/saltjs/salt-ui/wiki/swtich)
-* [slot](https://github.com/saltjs/salt-ui/wiki/slot)
-* [mask](https://github.com/saltjs/salt-ui/wiki/mask) 
-* [note](https://github.com/saltjs/salt-ui/wiki/note) 
-* [gallery](https://github.com/saltjs/salt-ui/wiki/gallery)
-* [slide](https://github.com/saltjs/salt-ui/wiki/slide) 
+[salt-ui.min.css][css]
 
-####表单控件
-* [field](https://github.com/saltjs/salt-ui/wiki/field)
-* [text-field](https://github.com/saltjs/salt-ui/wiki/text-field)
-* [textarea-field](https://github.com/saltjs/salt-ui/wiki/textarea-field)
-* [checkbox-field](https://github.com/saltjs/salt-ui/wiki/checkbox-field)
-* [radio-field](https://github.com/saltjs/salt-ui/wiki/radio-field)
-* [select-field](https://github.com/saltjs/salt-ui/wiki/select-field)
-* [switch-field](https://github.com/saltjs/salt-ui/wiki/switch-field)
+## 快速上手
+1. 下载安装开发环境（推荐使用 [Nowa]）
 
+    [Windows 版下载地址]
 
-####布局控件
-* [list](https://github.com/saltjs/salt-ui/wiki/list) 
-* [tab-bar](https://github.com/saltjs/salt-ui/wiki/tab-bar) 
-* [tab](https://github.com/saltjs/salt-ui/wiki/tab) 
-* [grid](https://github.com/saltjs/salt-ui/wiki/grid) 
-* [group](https://github.com/saltjs/salt-ui/wiki/group)
-* [layer](https://github.com/saltjs/salt-ui/wiki/layer) 
-* [scroller](https://github.com/saltjs/salt-ui/wiki/scroller) 
+    [Mac 版下载地址]
 
+2. 选择 nowa-template-salt 项目模板 Create
 
-####全局基础
-* [context](https://github.com/saltjs/salt-ui/wiki/context) 
-* [style](https://github.com/saltjs/salt-ui/wiki/style) 
+3. 点击 Start 启动项目，在浏览器中打开
 
+## 组件列表
+请参考[官方文档]
 
+[js]: //g.alicdn.com/platform/tingle-ui/2.1.1/salt-ui.min.js
+[css]: //g.alicdn.com/platform/tingle-ui/2.1.1/salt-ui.min.css
+[官方文档]: https://salt-ui.github.io/
+[示例项目]: https://github.com/saltjs/salt-ui
+[Nowa]: https://nowa-webpack.github.io
+[Windows 版下载地址]: https://alixux.org/downloads/nowa-gui.exe
+[Mac 版下载地址]: https://alixux.org/downloads/nowa-gui.dmg
